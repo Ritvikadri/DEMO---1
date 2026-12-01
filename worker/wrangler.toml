@@ -4,5 +4,5 @@ compatibility_date = "2025-01-01"
 
 [vars]
 # Your site's origin (no path, no trailing slash). Comma-separate several.
-ALLOWED_ORIGIN = "https://YOUR-USERNAME.github.io"
+ALLOWED_ORIGIN = "https://Ritvikadri.github.io"
 GEMINI_MODEL = "gemini-2.5-flash"
