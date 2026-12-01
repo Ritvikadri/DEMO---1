@@ -1,0 +1,80 @@
+/* ===== TextTone responsive layer – load AFTER style.css ===== */
+html{-webkit-text-size-adjust:100%}
+img,canvas,svg{max-width:100%}
+body{min-height:100vh;min-height:100dvh}
+
+/* ---------- Tablet (<= 1024px) ---------- */
+@media(max-width:1024px){
+  .hero{padding:0 24px;min-height:80vh;min-height:80svh}
+  .wrap{grid-template-columns:1fr;padding:44px 20px;gap:20px}
+  .sec-h{padding:36px 20px 0}
+  .stack{padding:40px 20px 12vh}
+  .htrack{height:auto;min-height:56vh}
+  .hcard{width:min(380px,76vw)}
+  .dots{right:14px}
+  .rope-wrap{transform:scale(.85);transform-origin:top right}
+}
+
+/* ---------- Mobile (<= 700px) ---------- */
+@media(max-width:700px){
+  header,body.scrolled header{padding:10px 14px;padding-right:84px}
+  .logo{font-size:22px}.logo-mark{width:32px;height:32px}
+  .hero{padding:0 16px;min-height:78vh;min-height:78svh}
+  h1{letter-spacing:-.035em}
+  .cta .btn{flex:1 1 100%;text-align:center}
+  .wave{height:64px;margin-top:36px;gap:2px}
+  .marquee{padding:20px 0}
+  .mq{-webkit-text-stroke-width:1px}
+
+  .mani{height:260vh}.mpin{padding:0 6vw}
+  .story{height:380vh}.caps{bottom:8vh;height:130px}.cap p{font-size:17px}
+  .dots{right:10px;gap:9px}
+  .s-wave{height:180px;gap:3px}
+
+  .wrap{padding:28px 12px;gap:16px}
+  .card{padding:14px;border-radius:18px}
+  textarea{min-height:200px;font-size:17px}   /* >=16px stops iOS zoom on focus */
+  select,input[type=text],input[type=password]{font-size:16px;padding:11px}
+  .row .btn{flex:1 1 auto;text-align:center}
+  .row .mute{flex:1 1 100%}
+  .player{gap:10px}
+  .disc{width:60px;height:60px;font-size:22px}
+  .player .btn{flex:1 1 calc(33% - 10px);text-align:center}
+  .viz{flex:1 1 100%;order:5;height:44px}
+  #dlLink{flex:1 1 100%;order:6;text-align:center}
+  .reader{font-size:17px;max-height:240px}
+  .tabs{overflow-x:auto;scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}
+  .tab{white-space:nowrap;padding:10px 12px}
+  .chip{padding:8px 14px}
+  input[type=range]{height:28px}
+
+  .hcard{width:78vw;padding:22px}.hcard h3{font-size:26px}.glyph{font-size:200px}
+  .hintro{width:70vw}
+  .hbar{bottom:6vh}
+
+  .scard{top:calc(10vh + var(--i)*18px);margin-bottom:26vh}
+  .scard .card{padding:26px;min-height:40vh}
+  .scard p{font-size:17px}
+  .foot{padding:10vh 14px 30px}
+  .rope-wrap{transform:scale(.7);right:-92px}
+  .rope-hint{display:none}
+}
+
+/* ---------- Small phones (<= 380px) ---------- */
+@media(max-width:380px){
+  .player .btn{flex-basis:calc(50% - 10px)}
+  .rope-wrap{right:-100px}
+}
+
+/* ---------- Landscape phones: keep sticky scenes usable ---------- */
+@media(max-height:480px) and (orientation:landscape){
+  .hero{min-height:auto;padding:70px 20px 30px}
+  .caps{bottom:4vh}.stage{height:44vh}
+}
+
+/* ---------- Touch devices: no hover-only tricks, bigger tap targets ---------- */
+@media(hover:none){
+  .btn,.chip,.tab{min-height:40px}
+  .btn:hover{transform:none;box-shadow:none}
+  html,html *{cursor:auto!important}
+}
